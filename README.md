@@ -11,4 +11,4 @@ This mobile-responsive web application automates a runner's entire pre-race sche
 * **Environmental Adaptation:** Programmed conditional logic to modify dynamic warm-up protocols and gear checklists based on current weather forecasts (Hot, Rainy, Freezing).
 * **Premium UX/UI:** Designed a modern, distraction-free athletic dark mode utilizing high-contrast charcoal and electric highlights, complete with custom audio cues and live countdown tickers.
 
-CLICK HERE TO VIEW MY LIVE APP:  https://app.base44.com/apps/6a18cc1a0030b96f4accdff7/editor/preview
+CLICK HERE TO VIEW MY LIVE APP:   https://ludicrous-apex-race-pro.base44.app
